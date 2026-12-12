@@ -1,0 +1,96 @@
+﻿Group presentation rubric
+
+
+Criterion and score
+	Exemplary
+	Proficient
+	Developing
+	Beginning
+	Business question and data
+	8  Defines the decision and data source. Explains the unit of observation and feature preparation.
+	6  Links the question, decision, and data. Leaves one preparation choice unexplained.
+	4  Describes a topic and dataset. The decision or preparation is unclear.
+	2  Names a topic or dataset with little connection to a decision.
+	Model fitting and evaluation
+
+
+	16  Fits the assigned method without labels. Justifies a setting, interprets a suitable check, and explains a limitation.
+	12  Fits the method without labels and interprets a suitable check. Omits a rationale or limitation.
+	8  Shows an unsupervised fit. The check is missing, unsuitable, or poorly explained.
+	4  Names the method. Gives little evidence it was fitted without labels.
+	Application workflow
+
+
+	8  Runs from data selection to results. Shows how to correct invalid input.
+	6  Completes the workflow. The input error is unclear or untested.
+	4  Runs part of the workflow. A manual workaround is needed to reach results.
+	2  Shows an interface but cannot trace a training run to displayed results.
+	Dashboard and interaction
+
+
+	16  Shows two defined KPIs and three labeled charts. Filtering and empty results work as described.
+	12  Shows the required KPIs, charts, and filter. Misses one label, definition, or empty-result message.
+	8  Shows useful views. A required view is missing or the filter updates inconsistently.
+	4  Shows isolated figures or charts with little connection to the model or decision.
+	Insights and actions
+
+
+	12  Quantifies two patterns from the analysis and justifies a feasible action for each.
+	9  Supports two findings with figures. One action is too broad.
+	6  Connects one finding to a displayed value and a relevant action.
+	3  States a finding or recommendation with little support from the dashboard.
+	
+
+
+
+
+
+
+
+
+
+Individual presentation rubric
+
+
+Criterion and score
+	Exemplary
+	Proficient
+	Developing
+	Beginning
+	Contribution and demonstration
+
+
+	12  Locates and demonstrates their work, explains a decision they made, and shows how it affects the system.
+	9  Demonstrates their work and explains its purpose. Its effect on another part is unclear.
+	6  Identifies a specific task but needs help showing or explaining the result.
+	3  Names a role but offers little evidence of a personal contribution.
+	Technical understanding
+
+
+	12  Explains how the method finds structure in the chosen features. Justifies a setting and explains a limitation.
+	9  Explains how the method finds structure and describes one setting. The limitation is vague.
+	6  Names the inputs and outputs. Needs help explaining how the method connects them.
+	3  Names the algorithm or tool but gives an inaccurate or incomplete account of its role.
+	Interpretation for a business user
+
+
+	8  Uses a displayed value to explain a discovered pattern and justify a feasible business action.
+	6  Interprets the result correctly and proposes an action. The link to the decision needs detail.
+	4  Reads the result correctly but needs prompting to explain its business meaning.
+	2  Mentions a result but misreads it or gives little explanation.
+	Delivery and Q&A
+
+
+	8  Presents a clear explanation and answers a follow-up independently using specific project evidence.
+	6  Presents clearly and answers accurately. The supporting example lacks detail.
+	4  Conveys the main idea but needs prompts to answer the follow-up or locate evidence.
+	2  Gives a fragmented explanation or relies on a teammate to answer.
+	
+
+
+
+
+
+
+
+IT 14/L   Business AnalyticsPage
